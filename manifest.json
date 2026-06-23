@@ -1,0 +1,12 @@
+{
+  "owner": "local",
+  "name": "context-compressor",
+  "type": "plugin",
+  "runner": "node",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "icon": "thumbnail.png",
+  "license": "MIT",
+  "description": "Keeps conversations manageable by injecting conciseness instructions as the conversation grows. Configurable message thresholds and compression style.",
+  "categories": ["tools", "prompt-preprocessor"]
+}
